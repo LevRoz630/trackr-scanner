@@ -3704,7 +3704,27 @@
       "company": "JLL",
       "programme": "Building Surveying Intern (July 2027 Start)",
       "notified_on": "2026-12-05"
+    },
+    "bdo-global|Explore BDO Insight Programme|spring-weeks": {
+      "company": "BDO Global",
+      "programme": "Explore BDO Insight Programme",
+      "notified_on": "2026-12-06"
+    },
+    "teza-technologies|2027 Quantitative Research Internship|summer-internships": {
+      "company": "Teza Technologies",
+      "programme": "2027 Quantitative Research Internship",
+      "notified_on": "2026-12-06"
+    },
+    "deliveroo|Software Engineering Summer Internship 2027|summer-internships": {
+      "company": "Deliveroo",
+      "programme": "Software Engineering Summer Internship 2027",
+      "notified_on": "2026-12-06"
+    },
+    "certara|Junior Software Developer (Student Intern)|summer-internships": {
+      "company": "Certara",
+      "programme": "Junior Software Developer (Student Intern)",
+      "notified_on": "2026-12-06"
     }
   },
-  "last_run": "2026-12-05T17:37:44.688738+00:00"
+  "last_run": "2026-12-06T17:34:20.348063+00:00"
 }
