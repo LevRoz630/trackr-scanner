@@ -3769,7 +3769,17 @@
       "company": "Nordic Semiconductor",
       "programme": "Summer Internship 2027 - Wi-Fi SoC Software",
       "notified_on": "2026-12-12"
+    },
+    "cfc|Summer Internship 2027|summer-internships": {
+      "company": "CFC",
+      "programme": "Summer Internship 2027",
+      "notified_on": "2026-12-13"
+    },
+    "woven-by-toyota|Software Engineer, Data Search (Internship)|summer-internships": {
+      "company": "Woven by Toyota",
+      "programme": "Software Engineer, Data Search (Internship)",
+      "notified_on": "2026-12-13"
     }
   },
-  "last_run": "2026-12-12T02:01:14.187556+00:00"
+  "last_run": "2026-12-13T00:44:27.215396+00:00"
 }
