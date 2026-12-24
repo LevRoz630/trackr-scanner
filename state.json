@@ -3944,7 +3944,17 @@
       "company": "Centrica",
       "programme": "Technology Summer Intern",
       "notified_on": "2026-12-23"
+    },
+    "g-research|Women in Quant Finance 2027|events": {
+      "company": "G-Research",
+      "programme": "Women in Quant Finance 2027",
+      "notified_on": "2026-12-24"
+    },
+    "bgf|Summer Internship 2027|summer-internships": {
+      "company": "BGF",
+      "programme": "Summer Internship 2027",
+      "notified_on": "2026-12-24"
     }
   },
-  "last_run": "2026-12-23T16:04:22.016925+00:00"
+  "last_run": "2026-12-24T15:59:10.908662+00:00"
 }
